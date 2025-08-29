@@ -1,0 +1,4 @@
+rootProject.name = "PdfiumAndroid-master"
+
+include ':pdfium'
+

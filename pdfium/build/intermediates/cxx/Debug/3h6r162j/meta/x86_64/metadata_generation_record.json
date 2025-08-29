@@ -1,0 +1,198 @@
+[
+  {
+    "level_": 0,
+    "message_": "Start JSON generation. Platform version: 21 min SDK version: x86_64",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 2093620912
+  },
+  {
+    "level_": 0,
+    "message_": "rebuilding JSON /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/.cxx/Debug/3h6r162j/x86_64/android_gradle_build.json due to:",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1401474000
+  },
+  {
+    "level_": 0,
+    "message_": "- a dependent build file changed",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1716639328
+  },
+  {
+    "level_": 0,
+    "message_": "  - /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Application.mk",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1618283846
+  },
+  {
+    "level_": 0,
+    "message_": "keeping json folder \u0027/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/.cxx/Debug/3h6r162j/x86_64\u0027 but regenerating project",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1809487181
+  },
+  {
+    "level_": 0,
+    "message_": "executing ndkBuild Executable : /home/sahilthapa/Android/Sdk/ndk/26.3.11579264/ndk-build\narguments : \nNDK_PROJECT_PATH\u003dnull\nAPP_BUILD_SCRIPT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk\nNDK_APPLICATION_MK\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Application.mk\nAPP_ABI\u003dx86_64\nNDK_ALL_ABIS\u003dx86_64\nNDK_DEBUG\u003d1\nAPP_PLATFORM\u003dandroid-21\nNDK_OUT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/obj\nNDK_LIBS_OUT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/lib\nAPP_SHORT_COMMANDS\u003dfalse\nLOCAL_SHORT_COMMANDS\u003dfalse\n-B\n-n\njvmArgs : \n\n",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -143395830
+  },
+  {
+    "level_": 0,
+    "message_": "Executable : /home/sahilthapa/Android/Sdk/ndk/26.3.11579264/ndk-build\narguments : \nNDK_PROJECT_PATH\u003dnull\nAPP_BUILD_SCRIPT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk\nNDK_APPLICATION_MK\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Application.mk\nAPP_ABI\u003dx86_64\nNDK_ALL_ABIS\u003dx86_64\nNDK_DEBUG\u003d1\nAPP_PLATFORM\u003dandroid-21\nNDK_OUT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/obj\nNDK_LIBS_OUT\u003d/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/lib\nAPP_SHORT_COMMANDS\u003dfalse\nLOCAL_SHORT_COMMANDS\u003dfalse\n-B\n-n\njvmArgs : \n\n",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1833736791
+  },
+  {
+    "level_": 0,
+    "message_": "parse and convert ndk-build output to build configuration JSON",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -664372342
+  },
+  {
+    "level_": 0,
+    "message_": "found application make file /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Application.mk",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -2004951701
+  },
+  {
+    "level_": 0,
+    "message_": "done executing ndkBuild",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 1200474224
+  },
+  {
+    "level_": 0,
+    "message_": "deleted unexpected build output /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/obj/local/x86_64/libc++_shared.so in incremental regenerate",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1820479827
+  },
+  {
+    "level_": 0,
+    "message_": "deleted unexpected build output /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/obj/local/x86_64/libmodpdfium.so in incremental regenerate",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1235736283
+  },
+  {
+    "level_": 0,
+    "message_": "write command file /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/.cxx/Debug/3h6r162j/x86_64/metadata_generation_command.txt",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 630162884
+  },
+  {
+    "level_": 0,
+    "message_": "JSON generation completed without problems",
+    "file_": "/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk",
+    "tag_": "debug|x86_64",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {},
+      "fieldsDescending": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": -1776129492
+  }
+]

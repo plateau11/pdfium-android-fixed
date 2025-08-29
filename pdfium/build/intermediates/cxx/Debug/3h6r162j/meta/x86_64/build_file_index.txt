@@ -1,0 +1,2 @@
+/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Android.mk
+/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/Application.mk

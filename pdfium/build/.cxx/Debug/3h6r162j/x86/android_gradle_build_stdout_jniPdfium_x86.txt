@@ -1,0 +1,3 @@
+[x86] Compile++      : jniPdfium <= mainJNILib.cpp
+[x86] Prebuilt       : libmodpdfium.so <= /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/lib/x86/
+[x86] SharedLibrary  : libjniPdfium.so

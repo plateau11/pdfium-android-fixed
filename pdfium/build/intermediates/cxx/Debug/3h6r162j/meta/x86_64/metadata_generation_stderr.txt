@@ -1,0 +1,2 @@
+/home/sahilthapa/Android/Sdk/ndk/26.3.11579264/build/core/build-binary.mk:701: warning: overriding recipe for target '/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/lib/x86_64/libc++_shared.so'
+/home/sahilthapa/Android/Sdk/ndk/26.3.11579264/build/core/install_stl.mk:19: warning: ignoring old recipe for target '/home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/build/intermediates/cxx/Debug/3h6r162j/lib/x86_64/libc++_shared.so'

@@ -1,0 +1,28 @@
+group = 'com.velocitylabs.sahilthapa'
+version = '1.9.2-fixed'
+
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion 34
+    ndkVersion "26.3.11579264"
+
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 34
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path "src/main/jni/Android.mk"  // point to your Android.mk
+        }
+    }
+}
+
+dependencies {
+    // Remove this:
+    // implementation 'com.android.support:support-v4:26.1.0'
+
+    // Add this instead:
+    implementation 'androidx.collection:collection:1.2.0'
+}

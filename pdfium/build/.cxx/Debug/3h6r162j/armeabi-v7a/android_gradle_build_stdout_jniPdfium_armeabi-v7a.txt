@@ -1,0 +1,3 @@
+[armeabi-v7a] Compile++ thumb: jniPdfium <= mainJNILib.cpp
+[armeabi-v7a] Prebuilt       : libmodpdfium.so <= /home/sahilthapa/AndroidStudioProjects/PdfiumAndroid-master/pdfium/src/main/jni/lib/armeabi-v7a/
+[armeabi-v7a] SharedLibrary  : libjniPdfium.so
